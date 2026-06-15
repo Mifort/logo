@@ -32,16 +32,7 @@ m250624_114041_create_table_logos.php # Миграция для создания
 
 ### Получение логотипа
 
-Используйте фасад `LogoApp` для получения данных:
-
-```php
-use src\Component\Logo\LogoApp;
-
-$logo = LogoApp::getLogoPh();
-if ($logo) {
-    echo $logo->desktop; // Имя файла для десктопа
-}
-```
+Используйте фасад `LogoApp` для получения данных
 
 ### Обновление логотипа
 
